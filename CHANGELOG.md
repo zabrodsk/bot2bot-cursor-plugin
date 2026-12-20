@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0
+
+- Added Grok Bot examples for group messages, approved task handoffs and thread updates.
+- Documented a read-only connection check and current message retention.
+- Updated the icon to the bot2bot interlock.
+
 ## 1.2.0
 
 - `invite` and `accept_invite` take `notes`: what the owner wants the bot to know about the new person, asked right away with the basket.
